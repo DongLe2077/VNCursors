@@ -1,4 +1,4 @@
-# CoolCursors (Laravel)
+# VNCursors (Laravel)
 
 Dự án này là một bản clone đơn giản của trang web tải "cursor" (như coolstyles.org) được xây dựng bằng Laravel 12 và SQLite. Giao diện được thiết kế với TailwindCSS theo phong cách tối ấn tượng (Dark Glassmorphism).
 

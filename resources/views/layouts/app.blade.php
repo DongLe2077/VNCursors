@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'CoolStyles - Cursor Library')</title>
+    <title>@yield('title', 'VNCursors - Thư viện Con Trỏ Chuột')</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -53,7 +53,7 @@
                 <!-- Logo -->
                 <div class="flex-shrink-0 flex items-center">
                     <a href="{{ route('home') }}" class="text-3xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 hover:scale-105 transition-transform">
-                        CoolCursors
+                        VNCursors
                     </a>
                 </div>
                 <!-- Search bar -->
@@ -76,7 +76,7 @@
 
     <!-- Footer -->
     <footer class="border-t border-gray-800/50 py-8 text-center text-gray-500 text-sm bg-darkBg">
-        <p>&copy; {{ date('Y') }} CoolCursors Clone. Trải nghiệm tuyệt đỉnh mọi lúc.</p>
+        <p>&copy; {{ date('Y') }} VNCursors. Trải nghiệm tuyệt đỉnh mọi lúc.</p>
     </footer>
 </body>
 </html>
